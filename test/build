@@ -1,0 +1,4 @@
+#!/bin/bash
+tinynurbs=../../dependencies/tinynurbs
+
+g++ -O3 -g -I${tinynurbs}/include/ -I${tinynurbs}/include/tinynurbs/core -I${tinynurbs}/dependencies/glm/ -I../ test.cpp ../point.cpp -o test

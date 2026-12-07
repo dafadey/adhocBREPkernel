@@ -1,0 +1,6 @@
+#!/bin/bash
+
+lazySTEP=../../lazySTEP/
+tinyNURBS=../../tinynurbs/include/
+
+g++ -O3 -g sample_STEP_reader.cpp ../point.cpp ${lazySTEP}/step.cpp -I${lazySTEP} -I../ -I${tinyNURBS} -o read_STEP 
